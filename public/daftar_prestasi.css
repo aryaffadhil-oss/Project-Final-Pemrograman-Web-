@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo-icon {
+    font-size: 24px;
+    color: #2196F3;
+    margin-right: 10px;
+}
+
+.logo-text strong {
+    font-size: 18px;
+    color: #1e3a5f;
+    display: block;
+}
+
+.logo-text span {
+    font-size: 12px;
+    color: #777;
+}
+
+.btn-home {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card-header-blue {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2196F3 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    align-items: center;
+}
+
+.header-blue-icon {
+    font-size: 40px;
+    margin-right: 20px;
+    opacity: 0.9;
+}
+
+.header-blue-content h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.card-stepper {
+    background-color: white;
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.stepper-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+}
+
+.step-circle {
+    width: 35px;
+    height: 35px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.step-item span {
+    font-size: 12px;
+    color: #888;
+}
+
+.step-item.active .step-circle {
+    background-color: #2196F3;
+}
+
+.step-item.active span {
+    color: #2196F3;
+    font-weight: bold;
+}
+
+.step-divider {
+    height: 2px;
+    background-color: #e0e0e0;
+    flex: 1;
+    margin: 0 10px;
+    position: relative;
+    top: -10px;
+}
+
+.step-divider.active {
+    background-color: #2196F3;
+}
+
+.form-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.form-card h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #1e3a5f;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2196F3;
+}
+
+.form-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+button[type="button"] {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-next {
+    background-color: #2196F3;
+    color: white;
+}
+
+.page-info {
+    font-size: 14px;
+    color: #666;
+}
+
+.error-box {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 12px;
+    border-left: 4px solid #c62828;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   STYLE TAMBAHAN UNTUK FOOTER GLOBAL & INFO BOX (PERSIS REFERENSI)
+   ========================================================================== */
+
+/* Induk Container Footer */
+.footer { 
+    background: #0f172a; 
+    color: #94a3b8; 
+    padding: 50px 5% 30px 5%; 
+    margin-top: 60px; 
+    width: 100%;
+    clear: both;
+}
+
+/* Tata Letak Grid Footer */
+.footer-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 50px;
+}
+
+/* Section Box di Dalam Footer */
+.footer-section h4 { 
+    color: white; 
+    margin-bottom: 20px; 
+    font-size: 1.1rem; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+
+.footer-section p { 
+    font-size: 0.9rem; 
+    line-height: 1.6; 
+    margin-bottom: 12px; 
+}
+
+.footer-section ul { 
+    list-style: none; 
+    padding: 0;
+}
+
+.footer-section ul li { 
+    margin-bottom: 12px; 
+    font-size: 0.9rem; 
+    cursor: pointer;
+    color: #94a3b8;
+    transition: all 0.3s ease;
+}
+
+/* Efek Hover Menu Cepat Footer */
+.footer-section ul li:hover {
+    color: #ffffff;
+    padding-left: 6px;
+}
+
+/* Garis Pembatas & Teks Paling Bawah */
+.footer-bottom-text {
+    text-align: center;
+    border-top: 1px solid #1e293b;
+    padding-top: 25px;
+    margin-top: 40px;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* ==========================================================================
+   STYLE AREA BAWAH FORM (COPY INFO & INFO BOX BLUE)
+   ========================================================================== */
+
+/* Jarak Teks Copyright di Atas Footer */
+.copy-info {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-top: 30px;
+    margin-bottom: 25px; 
+    line-height: 1.6;
+}
+
+/* Box Info Berwarna Biru Lembut */
+.info-box-blue {
+    background: #f1f5ff;
+    border: 1px solid #dbeafe;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 25px; 
+    margin-bottom: 10px;
+}
+
+.info-box-blue h3 {
+    color: var(--primary-blue);
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-box-blue ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.info-box-blue li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #3b4252;
+    line-height: 1.5;
+}
+
+/* Box Ringkasan Data (Summary Box) */
+.summary-box {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.summary-box h3 {
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    color: var(--text-dark);
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 40px;
+}
+
+.summary-grid div {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 6px 0;
+    font-size: 0.9rem;
+}
+
+.summary-grid span {
+    color: var(--text-muted);
+}
+
+.summary-grid strong {
+    color: var(--text-dark);
+}
